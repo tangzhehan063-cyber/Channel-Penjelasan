@@ -19,16 +19,16 @@ import wordsJson from '../../public/e1-06/words.json';
 
 export const R06_FRAMES = Math.round(68.9 * FPS);
 type Tex = ReturnType<typeof useTex>;
-const rnd = (i: number, k: number) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+export const rnd = (i: number, k: number) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
 
 // ---------- ukuran (meter) ----------
-const Y0 = 0.3, H = 3.0, T = 0.15, TOP = Y0 + H;            // lantai, tinggi dinding, tebal, puncak dinding
-const ZF = -1.2, ZB = -6.0, ZPAGAR = 3.0, ZBLK = -9.0;      // muka dinding depan, belakang, pagar depan, batas belakang
-const FZ = ZF - T / 2, BZ = ZB + T / 2, SX = 3 - T / 2;     // sumbu dinding
+export const Y0 = 0.3, H = 3.0, T = 0.15, TOP = Y0 + H;            // lantai, tinggi dinding, tebal, puncak dinding
+export const ZF = -1.2, ZB = -6.0, ZPAGAR = 3.0, ZBLK = -9.0;      // muka dinding depan, belakang, pagar depan, batas belakang
+export const FZ = ZF - T / 2, BZ = ZB + T / 2, SX = 3 - T / 2;     // sumbu dinding
 const H2 = 2.9, SLAB = 0.16, NAIK = SLAB + H2;              // lantai 2: pelat + dinding -> atap naik 3,06
-const RISE = 1.55, KM = (RISE) / 3, ANG = Math.atan(KM);    // atap pelana: puncak 1,55 di atas dinding (bubungan sejajar z)
+export const RISE = 1.55, KM = (RISE) / 3, ANG = Math.atan(KM);    // atap pelana: puncak 1,55 di atas dinding (bubungan sejajar z)
 const ROW = [-12, -6, 0, 6, 12];
-const WARNA = ['#e9dcc4', '#dfe7df', '#efe5d2', '#e6dccd', '#e2e4dc'];
+export const WARNA = ['#e9dcc4', '#dfe7df', '#efe5d2', '#e6dccd', '#e2e4dc'];
 
 // ---------- shot & keadaan per waktu ----------
 type Shot = {a: number; b: number; tele: boolean; keys: Key[]; bdg?: boolean};
@@ -74,7 +74,7 @@ type K = ReturnType<typeof keadaan>;
 
 // ---------- objek ----------
 /** dinding berlubang dengan opasitas (extrude); tekstur diulang tiap 1,6 m */
-const Dinding: React.FC<{L: number; Ht: number; holes: [number, number, number, number][]; map: THREE.Texture; o: number; c?: string}> = ({L, Ht, holes, map, o, c = '#ffffff'}) => {
+export const Dinding: React.FC<{L: number; Ht: number; holes: [number, number, number, number][]; map: THREE.Texture; o: number; c?: string}> = ({L, Ht, holes, map, o, c = '#ffffff'}) => {
   const g = useMemo(() => {
     const s = new THREE.Shape(); s.moveTo(-L / 2, 0); s.lineTo(L / 2, 0); s.lineTo(L / 2, Ht); s.lineTo(-L / 2, Ht); s.closePath();
     holes.forEach(([x, y, w, h]) => { const p = new THREE.Path(); p.moveTo(x - w / 2, y); p.lineTo(x + w / 2, y); p.lineTo(x + w / 2, y + h); p.lineTo(x - w / 2, y + h); p.closePath(); s.holes.push(p); });
@@ -84,13 +84,13 @@ const Dinding: React.FC<{L: number; Ht: number; holes: [number, number, number, 
   return <mesh geometry={g} castShadow={o >= 1} receiveShadow><meshStandardMaterial color={c} map={m} bumpMap={m} bumpScale={0.4} roughness={0.95} transparent={o < 1} opacity={o} depthWrite={o >= 1} side={THREE.DoubleSide} /></mesh>;
 };
 const SEGITIGA = (() => { const s = new THREE.Shape(); s.moveTo(-3, 0); s.lineTo(3, 0); s.lineTo(0, RISE - 0.08); s.closePath(); return s; })();
-const Gevel: React.FC<{map: THREE.Texture; o: number; c: string}> = ({map, o, c}) => {
+export const Gevel: React.FC<{map: THREE.Texture; o: number; c: string}> = ({map, o, c}) => {
   const g = useMemo(() => { const e = new THREE.ExtrudeGeometry(SEGITIGA, {depth: 0.12, bevelEnabled: false}); e.translate(0, 0, -0.06); return e; }, []);
   const m = useMemo(() => { const k = map.clone(); k.repeat.set(1 / 1.6, 1 / 1.6); k.needsUpdate = true; return k; }, [map]);
   return <mesh geometry={g} castShadow={o >= 1}><meshStandardMaterial color={c} map={m} roughness={0.95} transparent={o < 1} opacity={o} depthWrite={o >= 1} side={THREE.DoubleSide} /></mesh>;
 };
 /** jendela kaca + kusen; terang = kaca memantulkan langit, gelap = ruang di belakangnya gelap */
-const Jendela: React.FC<{x: number; y: number; z: number; w: number; h: number; b: Bahan; gelap?: number; o: number}> = ({x, y, z, w, h, b, gelap = 0, o}) => {
+export const Jendela: React.FC<{x: number; y: number; z: number; w: number; h: number; b: Bahan; gelap?: number; o: number}> = ({x, y, z, w, h, b, gelap = 0, o}) => {
   const kaca = new THREE.Color('#bfe1ef').lerp(new THREE.Color('#2b3138'), gelap);
   return (<group position={[x, y, z]}>
     <mesh><boxGeometry args={[w - 0.04, h - 0.04, 0.03]} /><meshStandardMaterial color={kaca} emissive={new THREE.Color('#9fd3ea')} emissiveIntensity={0.25 * (1 - gelap)} roughness={0.15} transparent opacity={0.85 * o} depthWrite={false} /></mesh>
@@ -233,7 +233,7 @@ const Rumah3: React.FC<{c: number; merah: number; b: Bahan; x: Tex; t: number}> 
   </group>);
 };
 
-const Garis: React.FC<{a: V3; b: V3; k: number; c?: string}> = ({a, b, k, c = '#ef6a4c'}) => {
+export const Garis: React.FC<{a: V3; b: V3; k: number; c?: string}> = ({a, b, k, c = '#ef6a4c'}) => {
   if (k < 0.01) return null;
   const d = new THREE.Vector3(b[0] - a[0], b[1] - a[1], b[2] - a[2]), L = d.length() * k, mid: V3 = [a[0] + d.x * k / 2, a[1] + d.y * k / 2, a[2] + d.z * k / 2];
   const rotY = Math.atan2(d.x, d.z);
@@ -304,7 +304,7 @@ const LABELS: Lb[] = [
   {a: 58.3, b: 62.6, text: 'Melebar sedikit', at: [0, 3.4, -6.75], side: 'R'},
   {a: 60.3, b: 62.6, text: 'Pondasi siap 2 lantai', at: [2.55, -1.1, -5.55], side: 'L', dy: 60},
 ];
-const Chip: React.FC<{t: number; a: number; b: number; text: string; x: number; y: number; c?: string; kecil?: string}> = ({t, a, b, text, x, y, c = '#ef6a4c', kecil}) => {
+export const Chip: React.FC<{t: number; a: number; b: number; text: string; x: number; y: number; c?: string; kecil?: string}> = ({t, a, b, text, x, y, c = '#ef6a4c', kecil}) => {
   const i = r(t, a, a + 0.4, back), o = 1 - r(t, b - 0.3, b); if (i * o <= 0.01) return null;
   return (<div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${0.8 + 0.2 * i})`, opacity: Math.min(1, i) * o, padding: '14px 30px 16px', borderRadius: 22, background: c, color: '#fff', fontFamily: 'Inter', fontWeight: 900, fontSize: 46, whiteSpace: 'nowrap', boxShadow: '0 10px 30px rgba(30,30,30,0.25)', textAlign: 'center'}}>
     {text}{kecil && <div style={{fontWeight: 700, fontSize: 28, opacity: 0.92, marginTop: 2}}>{kecil}</div>}
