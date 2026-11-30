@@ -95,3 +95,8 @@ Contoh: inkonsistensi komponen/material, animasi kaku, camera movement failure, 
 ## Catatan VO (28 Nov 2026)
 - User pilih Gemini TTS (Achernar). Take 1 (gaya bawaan): 70,1 dtk, F0 195 Hz, gagal `cek_suara` (nada tinggi, rentang lebar). Take 2 (arahan "tenang, nada rendah, tempo agak cepat"): 72,6 dtk, 2,12 kata/dtk. Final = take 2 + `atempo=1.06` (nada tetap): 68,5 dtk, 2,25 kata/dtk, F0 170 Hz, lolos `cek_suara`.
 - Transkripsi balik (gemini-3.5-transcribe) cocok dengan naskah, tanpa kata terpotong. Words `audio/e06-words.json` (align proporsional). Menunggu ACC VO.
+
+## Render & QC (30 Nov 2026)
+- `video/e1-06-tipe-36.mp4` 1080×1920, 68,9 dtk, −14,3 LUFS, puncak −1,4 dB; 540p dibuat. Render per bagian ±30 mnt.
+- `cek-mandiri` OK; `cek_kilau` OK (maks 122 px, batas 300); `cek-frame-rusak` 0 tile; 10 frame polos = dip transisi disengaja (6,15 / 25,0 / 35,5 / 47,0 / 56,5 / 62,8 dtk).
+- QC visual 14 frame dari MP4: label, kicker, subtitle tidak bertumpuk; chip penutup terpisah.
