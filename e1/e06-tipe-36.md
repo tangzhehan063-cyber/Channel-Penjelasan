@@ -31,7 +31,7 @@ Isi tanggal hanya setelah user menjawab di chat.
 - [x] Script final (dikunci): 28 Nov 2026, hook A, 154 kata
 - [x] VO final: 28 Nov 2026 (Gemini Achernar, 68,5 dtk)
 - [x] Style reference: 30 Nov 2026 (3 still referensi/e1-06)
-- [ ] Render batch besar (komposisi + estimasi waktu disetujui): 
+- [x] Render batch besar (komposisi + estimasi waktu disetujui): 30 Nov 2026, Tipe06 ±30–35 mnt
 - [ ] Publish: 
 - [ ] Merge ke `main`: 
 
