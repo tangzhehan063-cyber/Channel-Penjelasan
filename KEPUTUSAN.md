@@ -27,3 +27,4 @@ Tambahkan baris baru di bawah, jangan mengedit yang lama (beri tanggal). Bila do
 | 28 Nov | Rentang usia penonton channel: 25 sampai akhir 30-an (menggantikan "35+" di `CLAUDE.md`) | chat (user) |
 | 30 Nov | Eksperimen format "Kalau..., apa yang terjadi?" (efek domino renovasi/ubah rumah) mulai E1 #07; format penjelasan tidak dihapus, dibandingkan setelah ada metrik. Nama seri & penutup tetap | chat (user) |
 | 30 Nov | Topik E1 #07: carport dijadikan kamar atau warung (pilihan C) | chat (user) |
+| 30 Nov | Skill eksternal `remotion-3d-skill` (yusqohid, MIT) disimpan di `pustaka-skill/remotion-3d-skill/`, dipakai selektif lewat `remotion/src/e1/kit3d.tsx` (cutaway sloof bertulang, panah gaya, handheld drift); aset bertema lain (taksi, cyber grid, kripto, karakter) tidak dipakai; renderer & gaya E1-03 tetap | chat (user) |

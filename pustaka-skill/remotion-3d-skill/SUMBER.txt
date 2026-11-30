@@ -1,0 +1,2 @@
+63f6f09
+Sumber: github.com/yusqohid/remotion-3d-skill (MIT), disalin 30 Nov 2026 atas permintaan user. Dipakai selektif lewat remotion/src/e1/kit3d.tsx; tidak mengganti renderer/gaya (lihat pustaka-skill/INTEGRASI.md).

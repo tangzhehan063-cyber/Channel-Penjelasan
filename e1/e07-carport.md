@@ -28,3 +28,8 @@
 | 61,9–68,6 | Penutup | Gema hook: mobil kembali, chip KAMAR? WARUNG? TETAP CARPORT? | perspektif |
 
 Kode: `remotion/src/e1/Carport07.tsx` (komposisi `Carport07`), memakai ulang helper `Tipe06.tsx` (diekspor).
+
+## Revisi R1 (30 Nov): skill remotion-3d-skill
+- User minta pakai github.com/yusqohid/remotion-3d-skill. Diperiksa: kode R3F murni, MIT, tanpa API AI. Salinan: `pustaka-skill/remotion-3d-skill/`.
+- Dipakai lewat `kit3d.tsx`: `Sloof` (dari StructuralCutaway: beton tembus + besi + sengkang) di adegan x-ray, `PanahGaya` (dari ForceVectorArrow) untuk beban tembok baru, `drift()` (handheldDrift) di semua shot perspektif, `spring` Remotion untuk tembok baru yang turun.
+- Adegan x-ray ditambah push-in ke sambungan pondasi rumah vs lantai carport; rumah lama tembus pandang saat x-ray.
