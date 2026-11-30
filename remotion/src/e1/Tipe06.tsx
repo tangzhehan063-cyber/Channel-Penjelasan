@@ -14,7 +14,7 @@ import {Captions} from '../kit/teks';
 import {camAt, FPS, nudgeKey, r, type Key, type V3} from '../kit/waktu';
 import {Kicker, useTex} from './AnatomiRumah';
 import {Blok, useBahan, type Bahan} from './look';
-import {back, Cahaya, iso, Kabut, Label2, Langit, lerp, orb, proj2, Rig2, tele, type Kam, type Lb} from './Tiang03';
+import {back, Cahaya, iso, Kabut, Label2, Langit, lerp, orb, Rig2, tele, type Kam, type Lb} from './Tiang03';
 import wordsJson from '../../public/e1-06/words.json';
 
 export const R06_FRAMES = Math.round(68.9 * FPS);
@@ -38,7 +38,7 @@ const SHOTS: Shot[] = [
   {a: 6.15, b: 11.05, tele: true, keys: [iso(6.15, [0, 0.4, -3], 47, 30, 62), iso(11.05, [0, 0.4, -3], 49, 40, 64)]},
   {a: 11.05, b: 25.0, tele: true, keys: [iso(11.05, [0, 1.8, -5.0], 62, 214, 36), iso(14.4, [0, 1.8, -5.0], 64, 220, 38), iso(19.6, [0, 1.6, -4.4], 62, 208, 42),
     iso(22.6, [0, 1.2, -3.0], 50, 200, 58), iso(25.0, [0, 1.2, -3.0], 52, 196, 60)]},
-  {a: 25.0, b: 35.5, tele: false, keys: [orb(25.0, 34, 16, 32, [0, 4.4, -3]), orb(30.6, 40, 16, 32, [0, 5.2, -3]), orb(31.4, 42, 13, 28, [0, 3.0, -3.4]), orb(35.5, 50, 11, 27, [0, 2.6, -3.4])]},
+  {a: 25.0, b: 35.5, tele: false, keys: [orb(25.0, 34, 16, 32, [0, 4.4, -3]), orb(30.6, 40, 16, 33, [0, 5.8, -3]), orb(31.4, 42, 13, 29, [0, 3.6, -3.4]), orb(35.5, 50, 11, 28, [0, 3.2, -3.4])]},
   {a: 35.5, b: 47.0, tele: false, bdg: true, keys: [orb(35.5, 26, 13, 33, [0, 6.4, -3]), orb(38.3, 22, 13, 32, [0, 6.2, -3]), orb(42.6, 14, 12, 31, [0, 6.0, -3]), orb(47.0, 6, 12, 30, [0, 6.2, -3])]},
   {a: 47.0, b: 56.5, tele: false, keys: [orb(47.0, 36, 12, 30, [0, 3.2, -3.4]), orb(51.0, 28, 13, 31, [0, 4.0, -3.2]), orb(56.5, 20, 15, 33, [0, 4.6, -3])]},
   {a: 56.5, b: 62.8, tele: true, keys: [iso(56.5, [0, 1.6, -5.2], 60, 214, 38), iso(62.8, [0, 1.8, -5.0], 56, 228, 42)]},
@@ -57,7 +57,7 @@ const keadaan = (t: number) => {
     ext: di(t, 11.05, 25.0) ? r(t, 12.3, 13.7, back) * 3 : s7 ? r(t, 58.0, 59.3, back) * 1.5 : 0,
     lt2: turun, atap: NAIK * Math.min(1, turun) + angkat,
     dinding: s4 ? 1 - 0.74 * r(t, 31.0, 31.8) : s6 ? 0.26 : 1,
-    tanah: s4 ? 1 - 0.72 * r(t, 31.0, 31.8) : s6 ? 0.28 : s7 ? 1 - 0.68 * r(t, 59.7, 60.4) : 1,
+    tanah: s4 ? 1 - 0.72 * r(t, 31.0, 31.8) : s6 ? 0.28 : s7 ? 1 - 0.45 * r(t, 59.7, 60.4) : 1,
     struktur: s4 ? r(t, 31.0, 31.8) : s6 ? 1 : 0,
     beban: s4 ? r(t, 33.0, 33.5) : 0,
     kolomBaru: s6 ? r(t, 47.2, 49.3, Easing.out(Easing.cubic)) : 0,
@@ -66,6 +66,7 @@ const keadaan = (t: number) => {
     hujan: di(t, 11.05, 25.0) ? r(t, 22.4, 23.0) : 0,
     genang: di(t, 11.05, 25.0) ? r(t, 22.9, 24.6) : 0,
     ukur: di(t, 6.15, 11.05) ? r(t, 6.3, 6.9) : 0,
+    atapO: di(t, 6.15, 11.05) ? 1 - 0.78 * r(t, 6.3, 6.9) : 1,
     ukurTanah: di(t, 6.15, 11.05) ? r(t, 8.9, 9.6) : 0,
   };
 };
@@ -142,7 +143,7 @@ const Perluasan: React.FC<{D: number; b: Bahan; x: Tex; c: string; o?: number}> 
 
 /** rumah tipe 36: teras + pintu + jendela depan, jendela belakang, atap pelana genteng (segitiga gevel di depan & belakang) */
 const Rumah36: React.FC<{k: K; b: Bahan; x: Tex; c: string; utama: boolean}> = ({k, b, x, c, utama}) => {
-  const o = utama ? k.dinding : 1, lt2 = utama ? k.lt2 : 0, atap = utama ? k.atap : 0;
+  const ao = utama ? k.atapO : 1, o = utama ? k.dinding : 1, lt2 = utama ? k.lt2 : 0, atap = utama ? k.atap : 0;
   const hs = 3.1, Ls = hs / Math.cos(ANG) + 0.02, RZ0 = 0.35, RZ1 = ZB - 0.3, rl = RZ0 - RZ1, rc = (RZ0 + RZ1) / 2;
   const gt = useMemo(() => { const m = x.genteng.clone(); m.repeat.set(3, 4); m.needsUpdate = true; return m; }, [x.genteng]);
   return (<group>
@@ -170,11 +171,11 @@ const Rumah36: React.FC<{k: K; b: Bahan; x: Tex; c: string; utama: boolean}> = (
     </group>}
     {/* atap pelana: bubungan sejajar z, segitiga gevel di depan & belakang */}
     <group position={[0, TOP + atap, 0]}>
-      <group position={[0, 0, FZ]}><Gevel map={b.plester} o={o} c={c} /></group>
-      <group position={[0, 0, BZ]}><Gevel map={b.plester} o={o} c={c} /></group>
+      <group position={[0, 0, FZ]}><Gevel map={b.plester} o={Math.min(o, ao)} c={c} /></group>
+      <group position={[0, 0, BZ]}><Gevel map={b.plester} o={Math.min(o, ao)} c={c} /></group>
       {[-1, 1].map((s) => <mesh key={s} position={[s * hs / 2, RISE - KM * hs / 2 + 0.06, rc]} rotation={[0, 0, -s * ANG]} castShadow receiveShadow>
-        <boxGeometry args={[Ls, 0.08, rl]} /><meshStandardMaterial map={gt} bumpMap={gt} bumpScale={0.8} roughness={0.85} /></mesh>)}
-      <Blok p={[0, RISE + 0.1, rc]} s={[0.26, 0.12, rl + 0.04]} c="#a34a2a" r={0.8} />
+        <boxGeometry args={[Ls, 0.08, rl]} /><meshStandardMaterial map={gt} bumpMap={gt} bumpScale={0.8} roughness={0.85} transparent={ao < 1} opacity={ao} depthWrite={ao >= 1} /></mesh>)}
+      <Blok p={[0, RISE + 0.1, rc]} s={[0.26, 0.12, rl + 0.04]} c="#a34a2a" r={0.8} o={ao} />
     </group>
     {/* halaman depan (cor) + pagar rendah, gerbang terbuka di kiri */}
     <Blok p={[0, 0.05, (0 + ZPAGAR) / 2]} s={[5.96, 0.1, ZPAGAR - 0.02]} map={x.beton} rep={[2, 1]} c="#c9c5bb" />
@@ -194,18 +195,20 @@ const Hujan: React.FC<{k: number; t: number}> = ({k, t}) => {
     return <mesh key={i} position={[lerp(-8, 8, rnd(i, 1)), y, lerp(-9.5, 3, rnd(i, 2))]}><boxGeometry args={[0.025, 0.36, 0.025]} /><meshBasicMaterial color="#6fa6d0" transparent opacity={0.75 * k} depthWrite={false} /></mesh>; })}</group>);
 };
 
+/** satu lantai atas rumah kasus (tingkat modul: tidak dibuat ulang tiap frame) */
+const W3 = 5.2, D3 = 6.5;
+const Lt3: React.FC<{y: number; col: string; b: Bahan; x: Tex}> = ({y, col, b, x}) => (<group position={[0, y, 0]}>
+  <Blok p={[0, 0.08, -D3 / 2]} s={[W3 + 0.1, 0.16, D3 + 0.1]} map={x.beton} c="#cfcbc2" />
+  <Blok p={[0, 1.55, -D3 + 0.08]} s={[W3, 2.9, 0.16]} map={b.plester} rep={[3, 1.8]} c={col} />
+  {[-1, 1].map((s) => <Blok key={s} p={[s * (W3 / 2 - 0.08), 1.55, -D3 / 2]} s={[0.16, 2.9, D3 - 0.32]} map={b.plester} rep={[3, 1.8]} c={col} />)}
+  <Blok p={[0, 1.55, -0.08]} s={[W3, 2.9, 0.16]} map={b.plester} rep={[3, 1.8]} c={col} />
+  {[-1.3, 1.3].map((xx) => <Blok key={xx} p={[xx, 1.6, 0.0]} s={[1.3, 1.1, 0.04]} c="#9fc3d6" r={0.15} />)}
+</group>);
 /** rumah kasus Kab. Bandung: 3 lantai, lantai 1 warung (ilustrasi, bukan replika) */
 const Rumah3: React.FC<{c: number; merah: number; b: Bahan; x: Tex; t: number}> = ({c, merah, b, x, t}) => {
   const W = 5.2, D = 6.5, h1 = 3.0 * (1 - 0.72 * c), cz = -D / 2;
   const jit = t > 37.9 && t < 38.5 ? Math.sin(t * 70) * 0.03 : 0;
   const tint = `#${new THREE.Color('#d9cbb3').lerp(new THREE.Color('#e06650'), merah * 0.75).getHexString()}`;
-  const Lt: React.FC<{y: number; win: boolean; col: string}> = useMemo(() => ({y, win, col}) => (<group position={[0, y, 0]}>
-    <Blok p={[0, 0.08, cz]} s={[W + 0.1, 0.16, D + 0.1]} map={x.beton} c="#cfcbc2" />
-    <Blok p={[0, 1.55, -D + 0.08]} s={[W, 2.9, 0.16]} map={b.plester} rep={[3, 1.8]} c={col} />
-    {[-1, 1].map((s) => <Blok key={s} p={[s * (W / 2 - 0.08), 1.55, cz]} s={[0.16, 2.9, D - 0.32]} map={b.plester} rep={[3, 1.8]} c={col} />)}
-    <Blok p={[0, 1.55, -0.08]} s={[W, 2.9, 0.16]} map={b.plester} rep={[3, 1.8]} c={col} />
-    {win && [-1.3, 1.3].map((xx) => <Blok key={xx} p={[xx, 1.6, 0.0]} s={[1.3, 1.1, 0.04]} c="#9fc3d6" r={0.15} />)}
-  </group>), [b, x]);
   return (<group position={[jit, 0, 0]}>
     {/* lantai 1: warung, rolling door + tenda */}
     <group>
@@ -218,7 +221,7 @@ const Rumah3: React.FC<{c: number; merah: number; b: Bahan; x: Tex; t: number}> 
     {/* lantai 2-3 turun & miring saat ambruk */}
     <group position={[0, 0.3 + h1 - 0.02, cz]} rotation={[0.05 * c, 0, -0.11 * c]}>
       <group position={[0, 0, -cz]}>
-        <Lt y={0} win col="#d9cbb3" /><Lt y={3.06} win col="#d9cbb3" />
+        <Lt3 y={0} col="#d9cbb3" b={b} x={x} /><Lt3 y={3.06} col="#d9cbb3" b={b} x={x} />
         <group position={[0, 6.12, cz]}>
           {[-1, 1].map((s) => <mesh key={s} position={[s * W / 4, 0.75, 0]} rotation={[0, 0, -s * 0.52]} castShadow><boxGeometry args={[W / 2 / Math.cos(0.52) + 0.3, 0.08, D + 0.6]} /><meshStandardMaterial map={x.genteng} roughness={0.85} /></mesh>)}
           <Blok p={[0, 1.55, 0]} s={[0.26, 0.12, D + 0.64]} c="#a34a2a" />
@@ -261,7 +264,7 @@ const Dunia: React.FC<{t: number; bdg: boolean}> = ({t, bdg}) => {
       <KolomBaru k={k} x={x} />
       <Perluasan D={k.ext} b={b} x={x} c={WARNA[2]} />
       {/* hantu: lantai 2 (oranye) dan perluasan belakang (biru) */}
-      {k.hantuNaik > 0.01 && <Blok p={[0, TOP + 0.08 + H2 / 2 + 0.1, (ZF + ZB) / 2]} s={[6.1, H2, ZF - ZB + 0.1]} c="#ef6a4c" o={0.32 * Math.min(1, k.hantuNaik)} bayang={false} />}
+      {k.hantuNaik > 0.01 && <Blok p={[0, TOP + 0.08 + H2 / 2 + 0.1, (ZF + ZB) / 2]} s={[6.1, H2, ZF - ZB + 0.1]} c="#ef6a4c" o={0.26 * Math.min(1, k.hantuNaik)} bayang={false} />}
       {k.hantuLebar > 0.01 && <Blok p={[0, Y0 + H / 2, (ZB + ZBLK) / 2 - 0.05]} s={[6.1, H, ZB - ZBLK - 0.1]} c="#3e9ad6" o={0.32 * Math.min(1, k.hantuLebar)} bayang={false} />}
       {/* beban lantai 2: panah merah ke bawah */}
       {k.beban > 0.01 && [-1.8, 0, 1.8].flatMap((ax) => [-2.4, -4.8].map((az) => { const y = TOP + NAIK + 1.6 - ((t * 1.6 + ax + az) % 1.2) * 0.6; return <group key={`${ax}${az}`} position={[ax, y, az]}>
@@ -342,8 +345,6 @@ export const Tipe06: React.FC<{nudge?: number}> = ({nudge = 0}) => {
   const cam: Kam = sh.tele ? tele(camAt(sh.keys, t)) : {...nudgeKey(camAt(sh.keys, t), nudge), fov: 34};
   const dip = Math.max(0, ...SHOTS.slice(1).map((s) => r(t, s.a - 0.3, s.a) * (1 - r(t, s.a, s.a + 0.3))));
   const hookCam = (tt: number) => tt < 6.15 || tt >= 62.8;
-  const [nx, ny] = hookCam(t) ? proj2(cam, [0, TOP + 2.2, -3.6]) : [0, 0];
-  const [lx, ly] = hookCam(t) ? proj2(cam, [0, 2.0, -7.5]) : [0, 0];
   return (
     <AbsoluteFill style={{background: 'linear-gradient(180deg,#bcd8ee 0%,#e6eef0 55%,#f3e9d6 100%)'}}>
       <Audio src={staticFile('e1-06/vo.wav')} />
@@ -356,10 +357,10 @@ export const Tipe06: React.FC<{nudge?: number}> = ({nudge = 0}) => {
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(20,24,34,0.3) 100%)', pointerEvents: 'none'}} />
       {LABELS.map((l) => <Label2 key={l.text} l={l} t={t} cam={cam} />)}
       {hookCam(t) && <>
-        <Chip t={t} a={2.6} b={5.9} text="TIM NAIK" x={Math.min(820, Math.max(260, nx + 150))} y={Math.max(470, ny - 40)} />
-        <Chip t={t} a={3.9} b={5.9} text="TIM MELEBAR" x={Math.min(820, Math.max(260, lx - 150))} y={Math.max(470, ly - 150)} c="#3e9ad6" />
-        <Chip t={t} a={62.9} b={68.9} text="TIM NAIK" x={Math.min(820, Math.max(260, nx + 150))} y={Math.max(470, ny - 40)} />
-        <Chip t={t} a={63.6} b={68.9} text="TIM MELEBAR" x={Math.min(820, Math.max(260, lx - 150))} y={Math.max(470, ly - 150)} c="#3e9ad6" />
+        <Chip t={t} a={2.6} b={5.9} text="TIM NAIK" x={770} y={560} />
+        <Chip t={t} a={3.9} b={5.9} text="TIM MELEBAR" x={320} y={680} c="#3e9ad6" />
+        <Chip t={t} a={62.9} b={68.9} text="TIM NAIK" x={770} y={560} />
+        <Chip t={t} a={63.6} b={68.9} text="TIM MELEBAR" x={320} y={680} c="#3e9ad6" />
       </>}
       <Persen t={t} />
       <Chip t={t} a={40.2} b={42.3} text="Dirombak 3 tahun sebelumnya" x={540} y={520} c="#2a2a2e" />
