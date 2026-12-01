@@ -32,3 +32,4 @@ Tambahkan baris baru di bawah, jangan mengedit yang lama (beri tanggal). Bila do
 | 1 Des | Seri "Bangun dari Nol": animasi hanya **satu rumah tunggal**, tanpa deret rumah berdempetan | chat (user) |
 | 1 Des | Gaya animasi "rumus 2" (`remotion/src/e1/rumus2.tsx`: kotak membulat warna solid, bayangan kontak, pegas + stagger, kamera spline) disetujui user ("boleh juga style animasinya") | chat (user) |
 | 1 Des | E1 #07 tidak dirender (user); lanjut #08 | chat (user) |
+| 1 Des | Video berikutnya: kirim MP4 final saja, **tanpa versi 540p** | chat (user) |

@@ -20,7 +20,7 @@ Persetujuan pemilik **[ACC]** wajib sebelum: topik final, naskah final, VO, styl
 - Fakta akurat dan bersumber; klaim belum pasti ditandai `[CEK]`; jangan mengarang angka, kutipan, jumlah tayangan.
 - Semua teks publik (naskah, caption, judul, deskripsi, komentar) lewat skill humanizer.
 - VO: selalu tanya user **Gemini TTS atau ElevenLabs**. ElevenLabs: hanya setelah naskah ACC, 1 take (`generations_count: 1`), revisi hanya kalimat yang berubah, satu flow per video (catat `flow_id`).
-- Hasil jadi (MP4, cover, info) disimpan di Google Drive `Fakta Rumah / E1 / #NN - Judul` (folder induk `1Dx9nqhifWRbixFb_2u4XrHMIaHHJloAt`), bukan di GitHub. MP4 dikirim ke user lewat chat (+ versi 540p).
+- Hasil jadi (MP4, cover, info) disimpan di Google Drive `Fakta Rumah / E1 / #NN - Judul` (folder induk `1Dx9nqhifWRbixFb_2u4XrHMIaHHJloAt`), bukan di GitHub. MP4 dikirim ke user lewat chat (tanpa versi 540p, keputusan 1 Des).
 - Hemat token saat produksi: revisi ditampung lalu dikerjakan sekaligus, maks. 1 contact sheet per putaran, render di latar belakang tanpa laporan progres. Saat diskusi dengan user aturan ini tidak berlaku.
 
 ## Urutan kewenangan
