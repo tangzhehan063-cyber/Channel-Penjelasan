@@ -4,8 +4,11 @@
 - [x] Topik/seri: 1 Des 2026 ("Bangun dari Nol", satu rumah tunggal)
 - [x] Naskah: 1 Des 2026 (140 kata, `naskah/e08-bangun-dari-nol.txt`)
 - [x] VO final: 1 Des 2026 (Gemini Achernar, gemini-3.1-flash-tts-preview, 59,5 dtk, lolos `cek_suara` tanpa atempo)
-- [ ] Style/sheet (`referensi/e1-08/sheet-semua-adegan.jpg`)
-- [ ] Render penuh
+- [x] Style/sheet: 1 Des 2026
+- [x] Render penuh: 1 Des 2026
+
+## Render & QC
+- `tools/render-bagian.sh`: 1797 frame, 0 frame rusak; 59,9 dtk, −15,0 LUFS, puncak −1,4 dB; `cek-mandiri` OK. MP4 + 540p dikirim ke user (video/*.mp4 tidak di-commit).
 
 ## Riset
 `riset/2026-12-01-bangun-dari-nol.md`
