@@ -28,3 +28,6 @@ Tambahkan baris baru di bawah, jangan mengedit yang lama (beri tanggal). Bila do
 | 30 Nov | Eksperimen format "Kalau..., apa yang terjadi?" (efek domino renovasi/ubah rumah) mulai E1 #07; format penjelasan tidak dihapus, dibandingkan setelah ada metrik. Nama seri & penutup tetap | chat (user) |
 | 30 Nov | Topik E1 #07: carport dijadikan kamar atau warung (pilihan C) | chat (user) |
 | 30 Nov | Skill eksternal `remotion-3d-skill` (yusqohid, MIT) disimpan di `pustaka-skill/remotion-3d-skill/`, dipakai selektif lewat `remotion/src/e1/kit3d.tsx` (cutaway sloof bertulang, panah gaya, handheld drift); aset bertema lain (taksi, cyber grid, kripto, karakter) tidak dipakai; renderer & gaya E1-03 tetap | chat (user) |
+| 1 Des | Seri baru "Bangun dari Nol": video langkah demi langkah membangun, rumus animasi 2, twist "langkah yang sering dilewati" | chat (user) |
+| 1 Des | Seri "Bangun dari Nol": animasi hanya **satu rumah tunggal**, tanpa deret rumah berdempetan | chat (user) |
+| 1 Des | Gaya animasi "rumus 2" (`remotion/src/e1/rumus2.tsx`: kotak membulat warna solid, bayangan kontak, pegas + stagger, kamera spline) disetujui user ("boleh juga style animasinya") | chat (user) |
