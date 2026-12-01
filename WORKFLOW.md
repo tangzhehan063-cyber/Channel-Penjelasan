@@ -66,4 +66,4 @@ Gerbang persetujuan pemilik channel ditandai **[ACC]**: tanpa jawaban user di ch
 - Mata: 1 contact sheet seluruh video (`ffmpeg -vf "select='not(mod(n\,128))',scale=216:384,tile=8x2"`): sinkron VO–gambar, adegan lengkap, konsistensi, aset hilang, frame hitam/kosong, artefak, transisi, keterbacaan teks, keseimbangan audio.
 - Fakta: setiap klaim punya sumber; ilustrasi tidak menyesatkan.
 - Cacat diperbaiki per adegan: render ulang hanya bagian terkait (`--dari/--sampai`), sambung, cek lagi.
-- Hasil: MP4 penuh + 540p ke user (SendUserFile); cover 1080×1920; Drive `Fakta Rumah / E1 / #NN - Judul` (cover, info, 540p). Catat di log video dan `STATUS.md`. **[ACC] publish**, **[ACC] merge ke main** (Claude tidak merge sendiri).
+- Hasil: MP4 penuh ke user (SendUserFile), tanpa versi 540p (keputusan 1 Des); cover 1080×1920; Drive `Fakta Rumah / E1 / #NN - Judul` (cover, info). Catat di log video dan `STATUS.md`. **[ACC] publish**, **[ACC] merge ke main** (Claude tidak merge sendiri).
