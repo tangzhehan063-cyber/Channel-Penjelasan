@@ -43,6 +43,7 @@ import {R05_FRAMES, Sumur05} from './e1/Sumur05';
 import {R06_FRAMES, Tipe06} from './e1/Tipe06';
 import {Carport07, R07_FRAMES} from './e1/Carport07';
 import {Carport07Lama, R07L_FRAMES} from './e1/Carport07Lama';
+import {Bangun08, R08_FRAMES} from './e1/Bangun08';
 import {Cover22} from './v22/Cover22';
 import {Video23, V23_FRAMES} from './v23/Video23';
 import {Video24, V24_FRAMES} from './v24/Video24';
@@ -71,6 +72,7 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="Sumur05" component={Sumur05} durationInFrames={R05_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Tipe06" component={Tipe06} durationInFrames={R06_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Carport07" component={Carport07} durationInFrames={R07_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="Bangun08" component={Bangun08} durationInFrames={R08_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Carport07Lama" component={Carport07Lama} durationInFrames={R07L_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Video13" component={Video13} durationInFrames={V13_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Cover14" component={Cover14} durationInFrames={1} fps={30} width={1080} height={1920} />
