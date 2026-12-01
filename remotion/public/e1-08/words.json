@@ -1,0 +1,704 @@
+{
+"words": [
+{
+"word": "Kamu",
+"start": 0.273,
+"end": 0.605
+},
+{
+"word": "kira",
+"start": 0.605,
+"end": 0.936
+},
+{
+"word": "bangun",
+"start": 0.936,
+"end": 1.434
+},
+{
+"word": "rumah",
+"start": 1.434,
+"end": 1.848
+},
+{
+"word": "cuma",
+"start": 1.848,
+"end": 2.18
+},
+{
+"word": "cor,",
+"start": 2.18,
+"end": 2.429
+},
+{
+"word": "pasang",
+"start": 2.429,
+"end": 2.926
+},
+{
+"word": "tiang,",
+"start": 2.926,
+"end": 3.341
+},
+{
+"word": "pasang",
+"start": 3.341,
+"end": 3.838
+},
+{
+"word": "atap,",
+"start": 3.838,
+"end": 4.17
+},
+{
+"word": "beres?",
+"start": 4.17,
+"end": 4.584
+},
+{
+"word": "Kita",
+"start": 5.046,
+"end": 5.273
+},
+{
+"word": "bangun",
+"start": 5.273,
+"end": 5.613
+},
+{
+"word": "satu",
+"start": 5.613,
+"end": 5.84
+},
+{
+"word": "dari",
+"start": 5.84,
+"end": 6.067
+},
+{
+"word": "nol.",
+"start": 6.067,
+"end": 6.237
+},
+{
+"word": "Langkah",
+"start": 6.782,
+"end": 7.241
+},
+{
+"word": "satu,",
+"start": 7.241,
+"end": 7.503
+},
+{
+"word": "pasang",
+"start": 7.824,
+"end": 8.16
+},
+{
+"word": "bowplank.",
+"start": 8.16,
+"end": 8.607
+},
+{
+"word": "Ini",
+"start": 9.085,
+"end": 9.292
+},
+{
+"word": "patokan",
+"start": 9.292,
+"end": 9.774
+},
+{
+"word": "biar",
+"start": 9.774,
+"end": 10.049
+},
+{
+"word": "pondasi",
+"start": 10.049,
+"end": 10.532
+},
+{
+"word": "dan",
+"start": 10.532,
+"end": 10.738
+},
+{
+"word": "dinding",
+"start": 10.738,
+"end": 11.22
+},
+{
+"word": "lurus.",
+"start": 11.22,
+"end": 11.565
+},
+{
+"word": "Langkah",
+"start": 12.075,
+"end": 12.544
+},
+{
+"word": "dua,",
+"start": 12.544,
+"end": 12.745
+},
+{
+"word": "gali",
+"start": 13.008,
+"end": 13.374
+},
+{
+"word": "tanah,",
+"start": 13.374,
+"end": 13.832
+},
+{
+"word": "lalu",
+"start": 14.086,
+"end": 14.348
+},
+{
+"word": "susun",
+"start": 14.348,
+"end": 14.675
+},
+{
+"word": "pondasi",
+"start": 14.675,
+"end": 15.132
+},
+{
+"word": "batu",
+"start": 15.132,
+"end": 15.394
+},
+{
+"word": "kali.",
+"start": 15.394,
+"end": 15.656
+},
+{
+"word": "Langkah",
+"start": 16.289,
+"end": 16.713
+},
+{
+"word": "tiga,",
+"start": 16.713,
+"end": 16.956
+},
+{
+"word": "sloof.",
+"start": 17.212,
+"end": 17.62
+},
+{
+"word": "Balok",
+"start": 18.07,
+"end": 18.344
+},
+{
+"word": "beton",
+"start": 18.344,
+"end": 18.618
+},
+{
+"word": "bertulang",
+"start": 18.618,
+"end": 19.111
+},
+{
+"word": "di",
+"start": 19.111,
+"end": 19.22
+},
+{
+"word": "atas",
+"start": 19.22,
+"end": 19.439
+},
+{
+"word": "pondasi",
+"start": 19.439,
+"end": 19.823
+},
+{
+"word": "yang",
+"start": 19.823,
+"end": 20.042
+},
+{
+"word": "menahan",
+"start": 20.042,
+"end": 20.425
+},
+{
+"word": "dinding.",
+"start": 20.425,
+"end": 20.808
+},
+{
+"word": "Langkah",
+"start": 21.427,
+"end": 21.775
+},
+{
+"word": "empat,",
+"start": 21.775,
+"end": 22.024
+},
+{
+"word": "pasang",
+"start": 22.375,
+"end": 22.725
+},
+{
+"word": "bata.",
+"start": 22.725,
+"end": 22.959
+},
+{
+"word": "Kolom",
+"start": 23.512,
+"end": 23.766
+},
+{
+"word": "praktisnya",
+"start": 23.766,
+"end": 24.275
+},
+{
+"word": "sering",
+"start": 24.275,
+"end": 24.58
+},
+{
+"word": "dicor",
+"start": 24.58,
+"end": 24.834
+},
+{
+"word": "belakangan,",
+"start": 24.834,
+"end": 25.343
+},
+{
+"word": "di",
+"start": 25.589,
+"end": 25.701
+},
+{
+"word": "sela",
+"start": 25.701,
+"end": 25.924
+},
+{
+"word": "dinding,",
+"start": 25.924,
+"end": 26.314
+},
+{
+"word": "kira-kira",
+"start": 26.531,
+"end": 26.998
+},
+{
+"word": "tiap",
+"start": 26.998,
+"end": 27.232
+},
+{
+"word": "tiga",
+"start": 27.232,
+"end": 27.466
+},
+{
+"word": "meter.",
+"start": 27.466,
+"end": 27.758
+},
+{
+"word": "Langkah",
+"start": 28.426,
+"end": 28.841
+},
+{
+"word": "lima,",
+"start": 28.841,
+"end": 29.078
+},
+{
+"word": "ring",
+"start": 29.335,
+"end": 29.524
+},
+{
+"word": "balok.",
+"start": 29.524,
+"end": 29.76
+},
+{
+"word": "Pengikat",
+"start": 30.218,
+"end": 30.624
+},
+{
+"word": "di",
+"start": 30.624,
+"end": 30.725
+},
+{
+"word": "atas",
+"start": 30.725,
+"end": 30.929
+},
+{
+"word": "dinding.",
+"start": 30.929,
+"end": 31.284
+},
+{
+"word": "Langkah",
+"start": 31.887,
+"end": 32.31
+},
+{
+"word": "enam,",
+"start": 32.31,
+"end": 32.552
+},
+{
+"word": "rangka",
+"start": 32.846,
+"end": 33.189
+},
+{
+"word": "atap,",
+"start": 33.189,
+"end": 33.417
+},
+{
+"word": "lalu",
+"start": 33.806,
+"end": 34.003
+},
+{
+"word": "genteng.",
+"start": 34.003,
+"end": 34.346
+},
+{
+"word": "Rumah",
+"start": 34.864,
+"end": 35.138
+},
+{
+"word": "jadi.",
+"start": 35.138,
+"end": 35.357
+},
+{
+"word": "Sekarang",
+"start": 36.053,
+"end": 36.413
+},
+{
+"word": "kita",
+"start": 36.413,
+"end": 36.593
+},
+{
+"word": "ulang,",
+"start": 36.593,
+"end": 36.818
+},
+{
+"word": "tapi",
+"start": 37.128,
+"end": 37.35
+},
+{
+"word": "sloof-nya",
+"start": 37.35,
+"end": 37.795
+},
+{
+"word": "dilewati",
+"start": 37.795,
+"end": 38.24
+},
+{
+"word": "biar",
+"start": 38.24,
+"end": 38.463
+},
+{
+"word": "hemat.",
+"start": 38.463,
+"end": 38.741
+},
+{
+"word": "Lama-lama,",
+"start": 39.408,
+"end": 40.032
+},
+{
+"word": "kalau",
+"start": 40.214,
+"end": 40.483
+},
+{
+"word": "tanah",
+"start": 40.483,
+"end": 40.752
+},
+{
+"word": "turun",
+"start": 40.752,
+"end": 41.02
+},
+{
+"word": "nggak",
+"start": 41.02,
+"end": 41.289
+},
+{
+"word": "rata,",
+"start": 41.289,
+"end": 41.504
+},
+{
+"word": "dinding",
+"start": 41.835,
+"end": 42.168
+},
+{
+"word": "nggak",
+"start": 42.168,
+"end": 42.405
+},
+{
+"word": "punya",
+"start": 42.405,
+"end": 42.643
+},
+{
+"word": "balok",
+"start": 42.643,
+"end": 42.88
+},
+{
+"word": "yang",
+"start": 42.88,
+"end": 43.07
+},
+{
+"word": "mengunci",
+"start": 43.07,
+"end": 43.451
+},
+{
+"word": "di",
+"start": 43.451,
+"end": 43.546
+},
+{
+"word": "bawahnya.",
+"start": 43.546,
+"end": 43.926
+},
+{
+"word": "Dinding",
+"start": 44.459,
+"end": 44.857
+},
+{
+"word": "bisa",
+"start": 44.857,
+"end": 45.085
+},
+{
+"word": "retak,",
+"start": 45.085,
+"end": 45.369
+},
+{
+"word": "rumah",
+"start": 45.617,
+"end": 45.931
+},
+{
+"word": "bisa",
+"start": 45.931,
+"end": 46.182
+},
+{
+"word": "miring,",
+"start": 46.182,
+"end": 46.559
+},
+{
+"word": "pintu",
+"start": 46.559,
+"end": 46.873
+},
+{
+"word": "dan",
+"start": 46.873,
+"end": 47.061
+},
+{
+"word": "jendela",
+"start": 47.061,
+"end": 47.501
+},
+{
+"word": "bisa",
+"start": 47.501,
+"end": 47.752
+},
+{
+"word": "macet.",
+"start": 47.752,
+"end": 48.066
+},
+{
+"word": "Sloof",
+"start": 48.797,
+"end": 49.084
+},
+{
+"word": "cuma",
+"start": 49.084,
+"end": 49.314
+},
+{
+"word": "satu",
+"start": 49.314,
+"end": 49.543
+},
+{
+"word": "langkah,",
+"start": 49.543,
+"end": 49.944
+},
+{
+"word": "tapi",
+"start": 50.238,
+"end": 50.454
+},
+{
+"word": "dia",
+"start": 50.454,
+"end": 50.616
+},
+{
+"word": "yang",
+"start": 50.616,
+"end": 50.833
+},
+{
+"word": "mengikat",
+"start": 50.833,
+"end": 51.266
+},
+{
+"word": "dinding",
+"start": 51.266,
+"end": 51.644
+},
+{
+"word": "ke",
+"start": 51.644,
+"end": 51.753
+},
+{
+"word": "pondasi.",
+"start": 51.753,
+"end": 52.131
+},
+{
+"word": "Menurut",
+"start": 52.809,
+"end": 53.226
+},
+{
+"word": "kamu,",
+"start": 53.226,
+"end": 53.465
+},
+{
+"word": "langkah",
+"start": 53.683,
+"end": 53.975
+},
+{
+"word": "mana",
+"start": 53.975,
+"end": 54.141
+},
+{
+"word": "yang",
+"start": 54.141,
+"end": 54.308
+},
+{
+"word": "paling",
+"start": 54.308,
+"end": 54.558
+},
+{
+"word": "sering",
+"start": 54.558,
+"end": 54.808
+},
+{
+"word": "dihemat?",
+"start": 54.808,
+"end": 55.1
+},
+{
+"word": "Tulis",
+"start": 55.622,
+"end": 55.867
+},
+{
+"word": "di",
+"start": 55.867,
+"end": 55.965
+},
+{
+"word": "komentar.",
+"start": 55.965,
+"end": 56.358
+},
+{
+"word": "Follow",
+"start": 57.064,
+"end": 57.445
+},
+{
+"word": "buat",
+"start": 57.445,
+"end": 57.699
+},
+{
+"word": "fakta",
+"start": 57.699,
+"end": 58.017
+},
+{
+"word": "rumah",
+"start": 58.017,
+"end": 58.334
+},
+{
+"word": "berikutnya!",
+"start": 58.334,
+"end": 58.969
+}
+]
+}
