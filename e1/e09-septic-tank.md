@@ -4,8 +4,11 @@
 - [x] Topik: 2 Des 2026 (lanjutan seri, urutan lebih panjang)
 - [x] Naskah: 2 Des 2026 (147 kata, `naskah/e09-septic-tank.txt`)
 - [x] VO final: 2 Des 2026 (Gemini Achernar, gemini-3.1-flash-tts-preview; take 2 + atempo 1,10 = 65,9 dtk, F0 159 Hz, lolos `cek_suara`; take 1 nada 185 Hz gagal)
-- [ ] Sheet (`referensi/e1-09/sheet-semua-adegan.jpg`)
-- [ ] Render penuh
+- [x] Sheet: 2 Des 2026
+- [x] Render penuh: 2 Des 2026
+
+## Render & QC
+- `tools/render-bagian.sh`: 1989 frame, 0 frame rusak; 66,3 dtk, −14,7 LUFS, puncak −1,3 dB; `cek-mandiri` OK. MP4 dikirim (tanpa 540p).
 
 ## Riset
 `riset/2026-12-02-septic-tank.md`
