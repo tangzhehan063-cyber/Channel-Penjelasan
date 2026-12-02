@@ -13,7 +13,7 @@ Riwayat lengkap sampai 25 Nov 2026: `arsip/riwayat/STATUS-riwayat-sampai-2026-11
 | 01 | Rumah Belanda Adem Tanpa AC | dirender (59,0 dtk), belum cover/publish | arah lama semi-realistis; log `e1/e01-rumah-belanda-adem.md` |
 | 02 | Tanah Turun, Lantai Ditinggikan | dirender (58,5 dtk), 540p di Drive, belum cover/publish | arah lama; log `e1/e02-tanah-turun.md` |
 | 03 | Tiang Listrik di Depan Pagar, Tolak Rezeki? | **berhasil, patokan visual**; dirender 68,4 dtk, MP4 dikirim ke user | log `e1/e03-tiang-listrik.md` |
-| 09 | Bangun dari Nol #2: septic tank (10 langkah, dasar tidak dicor) | naskah ACC 2 Des (147 kata); VO Gemini 65,9 dtk menunggu ACC | riset `riset/2026-12-02-septic-tank.md`, naskah `naskah/e09-septic-tank.txt` |
+| 09 | Bangun dari Nol #2: septic tank (10 langkah, dasar tidak dicor) | naskah ACC 2 Des (147 kata); VO ACC (65,9 dtk); komposisi `Septik09`, sheet dikirim, menunggu ACC render | riset `riset/2026-12-02-septic-tank.md`, naskah `naskah/e09-septic-tank.txt` |
 | 08 | Bangun dari Nol #1: rumah tipe 36, sloof dilewati | naskah + VO ACC 1 Des (Gemini, 59,5 dtk); dirender 59,9 dtk (−15,0 LUFS, puncak −1,4 dB, 0 frame rusak), MP4 + 540p dikirim; **diterima user (2 Des)** | riset `riset/2026-12-01-bangun-dari-nol.md`, naskah `naskah/e08-bangun-dari-nol.txt` |
 | 07 | Kalau Carport Dijadikan Kamar? (format "Kalau...") | dibangun ulang dengan rumus 2; **tidak dirender** (keputusan user 1 Des) | `e1/e07-carport.md`, komposisi `Carport07` |
 | 06 | Rumah Tipe 36: Naik Tingkat atau Melebar? | naskah ACC 28 Nov, caption siap; dirender 68,9 dtk (−14,3 LUFS), MP4 + 540p dikirim; menunggu tanggapan user | log `e1/e06-tipe-36.md`, riset `riset/2026-11-28-rumah-tipe-36.md`; audiens kini 25 sampai akhir 30-an |
