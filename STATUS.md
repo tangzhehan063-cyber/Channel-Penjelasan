@@ -13,7 +13,7 @@ Riwayat lengkap sampai 25 Nov 2026: `arsip/riwayat/STATUS-riwayat-sampai-2026-11
 | 01 | Rumah Belanda Adem Tanpa AC | dirender (59,0 dtk), belum cover/publish | arah lama semi-realistis; log `e1/e01-rumah-belanda-adem.md` |
 | 02 | Tanah Turun, Lantai Ditinggikan | dirender (58,5 dtk), 540p di Drive, belum cover/publish | arah lama; log `e1/e02-tanah-turun.md` |
 | 03 | Tiang Listrik di Depan Pagar, Tolak Rezeki? | **berhasil, patokan visual**; dirender 68,4 dtk, MP4 dikirim ke user | log `e1/e03-tiang-listrik.md` |
-| 10 | Bangun dari Nol #3: pagar tembok (tanpa kolom & ring balok) | naskah ACC 2 Des; VO Gemini 63,6 dtk menunggu ACC | riset `riset/2026-12-02-pagar-tembok.md`, naskah `naskah/e10-pagar-tembok.txt` |
+| 10 | Bangun dari Nol #3: pagar tembok (tanpa kolom & ring balok) | naskah + VO ACC 2 Des (63,6 dtk); komposisi `Pagar10`, sheet dikirim, menunggu ACC render | riset `riset/2026-12-02-pagar-tembok.md`, naskah `naskah/e10-pagar-tembok.txt` |
 | 09 | Bangun dari Nol #2: septic tank (10 langkah, dasar tidak dicor) | naskah ACC 2 Des (147 kata); VO ACC (65,9 dtk); dirender 66,3 dtk (−14,7 LUFS, puncak −1,3 dB, 0 frame rusak), MP4 dikirim; **diterima user (2 Des)** | riset `riset/2026-12-02-septic-tank.md`, naskah `naskah/e09-septic-tank.txt` |
 | 08 | Bangun dari Nol #1: rumah tipe 36, sloof dilewati | naskah + VO ACC 1 Des (Gemini, 59,5 dtk); dirender 59,9 dtk (−15,0 LUFS, puncak −1,4 dB, 0 frame rusak), MP4 + 540p dikirim; **diterima user (2 Des)** | riset `riset/2026-12-01-bangun-dari-nol.md`, naskah `naskah/e08-bangun-dari-nol.txt` |
 | 07 | Kalau Carport Dijadikan Kamar? (format "Kalau...") | dibangun ulang dengan rumus 2; **tidak dirender** (keputusan user 1 Des) | `e1/e07-carport.md`, komposisi `Carport07` |
