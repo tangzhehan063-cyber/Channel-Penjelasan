@@ -1,0 +1,709 @@
+{
+"words": [
+{
+"word": "Pagar",
+"start": 0.294,
+"end": 0.623
+},
+{
+"word": "tembok",
+"start": 0.623,
+"end": 1.019
+},
+{
+"word": "tinggi",
+"start": 1.019,
+"end": 1.414
+},
+{
+"word": "tapi",
+"start": 1.414,
+"end": 1.918
+},
+{
+"word": "cuma",
+"start": 1.918,
+"end": 2.181
+},
+{
+"word": "bata",
+"start": 2.181,
+"end": 2.445
+},
+{
+"word": "disusun,",
+"start": 2.445,
+"end": 2.906
+},
+{
+"word": "tanpa",
+"start": 3.319,
+"end": 3.58
+},
+{
+"word": "tiang.",
+"start": 3.58,
+"end": 3.841
+},
+{
+"word": "Kuat",
+"start": 4.415,
+"end": 4.586
+},
+{
+"word": "nggak?",
+"start": 4.586,
+"end": 4.8
+},
+{
+"word": "Kita",
+"start": 5.481,
+"end": 5.676
+},
+{
+"word": "bangun",
+"start": 5.676,
+"end": 5.97
+},
+{
+"word": "dari",
+"start": 5.97,
+"end": 6.165
+},
+{
+"word": "nol.",
+"start": 6.165,
+"end": 6.312
+},
+{
+"word": "Satu,",
+"start": 6.947,
+"end": 7.447
+},
+{
+"word": "pasang",
+"start": 7.762,
+"end": 8.112
+},
+{
+"word": "patok",
+"start": 8.112,
+"end": 8.403
+},
+{
+"word": "dan",
+"start": 8.403,
+"end": 8.578
+},
+{
+"word": "benang",
+"start": 8.578,
+"end": 8.928
+},
+{
+"word": "biar",
+"start": 8.928,
+"end": 9.161
+},
+{
+"word": "lurus.",
+"start": 9.161,
+"end": 9.453
+},
+{
+"word": "Dua,",
+"start": 9.956,
+"end": 10.361
+},
+{
+"word": "gali",
+"start": 10.66,
+"end": 10.912
+},
+{
+"word": "tanah.",
+"start": 10.912,
+"end": 11.228
+},
+{
+"word": "Tiga,",
+"start": 11.913,
+"end": 12.294
+},
+{
+"word": "susun",
+"start": 12.661,
+"end": 12.961
+},
+{
+"word": "pondasi",
+"start": 12.961,
+"end": 13.38
+},
+{
+"word": "batu",
+"start": 13.38,
+"end": 13.62
+},
+{
+"word": "kali.",
+"start": 13.62,
+"end": 13.86
+},
+{
+"word": "Empat,",
+"start": 14.502,
+"end": 14.838
+},
+{
+"word": "cor",
+"start": 15.314,
+"end": 15.485
+},
+{
+"word": "sloof",
+"start": 15.485,
+"end": 15.77
+},
+{
+"word": "di",
+"start": 15.77,
+"end": 15.884
+},
+{
+"word": "atasnya.",
+"start": 15.884,
+"end": 16.283
+},
+{
+"word": "Lima,",
+"start": 16.995,
+"end": 17.373
+},
+{
+"word": "berdirikan",
+"start": 17.719,
+"end": 18.292
+},
+{
+"word": "besi",
+"start": 18.292,
+"end": 18.521
+},
+{
+"word": "kolom,",
+"start": 18.521,
+"end": 18.808
+},
+{
+"word": "kira-kira",
+"start": 19.157,
+"end": 19.603
+},
+{
+"word": "tiap",
+"start": 19.603,
+"end": 19.826
+},
+{
+"word": "tiga",
+"start": 19.826,
+"end": 20.049
+},
+{
+"word": "meter.",
+"start": 20.049,
+"end": 20.328
+},
+{
+"word": "Enam,",
+"start": 21.053,
+"end": 21.405
+},
+{
+"word": "pasang",
+"start": 21.772,
+"end": 22.101
+},
+{
+"word": "bata",
+"start": 22.101,
+"end": 22.32
+},
+{
+"word": "di",
+"start": 22.32,
+"end": 22.429
+},
+{
+"word": "antara",
+"start": 22.429,
+"end": 22.758
+},
+{
+"word": "besi",
+"start": 22.758,
+"end": 22.977
+},
+{
+"word": "itu.",
+"start": 22.977,
+"end": 23.142
+},
+{
+"word": "Tujuh,",
+"start": 23.869,
+"end": 24.219
+},
+{
+"word": "cor",
+"start": 24.639,
+"end": 24.793
+},
+{
+"word": "kolom",
+"start": 24.793,
+"end": 25.051
+},
+{
+"word": "praktisnya.",
+"start": 25.051,
+"end": 25.565
+},
+{
+"word": "Delapan,",
+"start": 26.27,
+"end": 26.748
+},
+{
+"word": "cor",
+"start": 27.149,
+"end": 27.326
+},
+{
+"word": "ring",
+"start": 27.326,
+"end": 27.563
+},
+{
+"word": "balok",
+"start": 27.563,
+"end": 27.858
+},
+{
+"word": "di",
+"start": 27.858,
+"end": 27.977
+},
+{
+"word": "atas,",
+"start": 27.977,
+"end": 28.213
+},
+{
+"word": "pengikat",
+"start": 28.514,
+"end": 28.911
+},
+{
+"word": "semua",
+"start": 28.911,
+"end": 29.16
+},
+{
+"word": "kolom.",
+"start": 29.16,
+"end": 29.408
+},
+{
+"word": "Sembilan,",
+"start": 30.1,
+"end": 30.597
+},
+{
+"word": "plester",
+"start": 30.992,
+"end": 31.414
+},
+{
+"word": "dan",
+"start": 31.414,
+"end": 31.595
+},
+{
+"word": "aci.",
+"start": 31.595,
+"end": 31.776
+},
+{
+"word": "Sepuluh,",
+"start": 32.448,
+"end": 32.879
+},
+{
+"word": "cat.",
+"start": 33.271,
+"end": 33.392
+},
+{
+"word": "Sekarang",
+"start": 34.147,
+"end": 34.503
+},
+{
+"word": "versi",
+"start": 34.503,
+"end": 34.726
+},
+{
+"word": "hemat:",
+"start": 34.726,
+"end": 34.948
+},
+{
+"word": "bata",
+"start": 35.62,
+"end": 35.839
+},
+{
+"word": "disusun",
+"start": 35.839,
+"end": 36.22
+},
+{
+"word": "tinggi",
+"start": 36.22,
+"end": 36.547
+},
+{
+"word": "tanpa",
+"start": 36.547,
+"end": 36.819
+},
+{
+"word": "kolom",
+"start": 36.819,
+"end": 37.092
+},
+{
+"word": "dan",
+"start": 37.092,
+"end": 37.256
+},
+{
+"word": "ring",
+"start": 37.256,
+"end": 37.474
+},
+{
+"word": "balok.",
+"start": 37.474,
+"end": 37.746
+},
+{
+"word": "Nggak",
+"start": 38.366,
+"end": 38.561
+},
+{
+"word": "ada",
+"start": 38.561,
+"end": 38.678
+},
+{
+"word": "rangka",
+"start": 38.678,
+"end": 38.912
+},
+{
+"word": "yang",
+"start": 38.912,
+"end": 39.068
+},
+{
+"word": "mengikat.",
+"start": 39.068,
+"end": 39.38
+},
+{
+"word": "Kena",
+"start": 40.106,
+"end": 40.442
+},
+{
+"word": "angin",
+"start": 40.442,
+"end": 40.861
+},
+{
+"word": "atau",
+"start": 40.861,
+"end": 41.197
+},
+{
+"word": "tanah",
+"start": 41.197,
+"end": 41.984
+},
+{
+"word": "bergerak,",
+"start": 41.984,
+"end": 42.656
+},
+{
+"word": "lama-lama",
+"start": 43.458,
+"end": 43.902
+},
+{
+"word": "bisa",
+"start": 43.902,
+"end": 44.124
+},
+{
+"word": "miring.",
+"start": 44.124,
+"end": 44.457
+},
+{
+"word": "Februari",
+"start": 44.457,
+"end": 44.901
+},
+{
+"word": "2026",
+"start": 44.901,
+"end": 45.123
+},
+{
+"word": "di",
+"start": 45.123,
+"end": 45.234
+},
+{
+"word": "Kalibata,",
+"start": 45.234,
+"end": 45.678
+},
+{
+"word": "Jakarta",
+"start": 45.678,
+"end": 46.067
+},
+{
+"word": "Selatan,",
+"start": 46.067,
+"end": 46.455
+},
+{
+"word": "tembok",
+"start": 46.929,
+"end": 47.225
+},
+{
+"word": "warga",
+"start": 47.225,
+"end": 47.472
+},
+{
+"word": "setinggi",
+"start": 47.472,
+"end": 47.866
+},
+{
+"word": "lima",
+"start": 47.866,
+"end": 48.064
+},
+{
+"word": "meter",
+"start": 48.064,
+"end": 48.311
+},
+{
+"word": "yang",
+"start": 48.311,
+"end": 48.508
+},
+{
+"word": "sudah",
+"start": 48.508,
+"end": 48.755
+},
+{
+"word": "lama",
+"start": 48.755,
+"end": 48.952
+},
+{
+"word": "miring",
+"start": 48.952,
+"end": 49.248
+},
+{
+"word": "roboh",
+"start": 49.248,
+"end": 49.495
+},
+{
+"word": "menimpa",
+"start": 49.495,
+"end": 49.84
+},
+{
+"word": "sekolah.",
+"start": 49.84,
+"end": 50.186
+},
+{
+"word": "Sekolah",
+"start": 50.899,
+"end": 51.206
+},
+{
+"word": "sudah",
+"start": 51.206,
+"end": 51.426
+},
+{
+"word": "mengingatkan",
+"start": 51.426,
+"end": 51.953
+},
+{
+"word": "pemiliknya",
+"start": 51.953,
+"end": 52.393
+},
+{
+"word": "sejak",
+"start": 52.393,
+"end": 52.612
+},
+{
+"word": "Desember.",
+"start": 52.612,
+"end": 52.964
+},
+{
+"word": "Apa",
+"start": 53.703,
+"end": 53.868
+},
+{
+"word": "pun",
+"start": 53.868,
+"end": 54.033
+},
+{
+"word": "penyebabnya,",
+"start": 54.033,
+"end": 54.638
+},
+{
+"word": "tembok",
+"start": 55.137,
+"end": 55.415
+},
+{
+"word": "yang",
+"start": 55.415,
+"end": 55.6
+},
+{
+"word": "miring",
+"start": 55.6,
+"end": 55.878
+},
+{
+"word": "itu",
+"start": 55.878,
+"end": 56.017
+},
+{
+"word": "tanda",
+"start": 56.017,
+"end": 56.248
+},
+{
+"word": "bahaya.",
+"start": 56.248,
+"end": 56.526
+},
+{
+"word": "Pagar",
+"start": 57.285,
+"end": 57.528
+},
+{
+"word": "di",
+"start": 57.528,
+"end": 57.625
+},
+{
+"word": "sekitarmu",
+"start": 57.625,
+"end": 58.063
+},
+{
+"word": "ada",
+"start": 58.063,
+"end": 58.209
+},
+{
+"word": "yang",
+"start": 58.209,
+"end": 58.403
+},
+{
+"word": "mulai",
+"start": 58.403,
+"end": 58.647
+},
+{
+"word": "miring?",
+"start": 58.647,
+"end": 58.938
+},
+{
+"word": "Tulis",
+"start": 59.507,
+"end": 59.725
+},
+{
+"word": "di",
+"start": 59.725,
+"end": 59.812
+},
+{
+"word": "komentar.",
+"start": 59.812,
+"end": 60.161
+},
+{
+"word": "Follow",
+"start": 60.936,
+"end": 61.383
+},
+{
+"word": "buat",
+"start": 61.383,
+"end": 61.682
+},
+{
+"word": "fakta",
+"start": 61.682,
+"end": 62.055
+},
+{
+"word": "rumah",
+"start": 62.055,
+"end": 62.428
+},
+{
+"word": "berikutnya!",
+"start": 62.428,
+"end": 63.174
+}
+]
+}
