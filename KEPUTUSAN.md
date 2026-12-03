@@ -19,8 +19,8 @@ Baris di tabel tidak diedit; daftar ini menandai yang tidak berlaku lagi.
 | 12 Nov (ACC hanya 2 titik) | 25 Nov (urutan produksi tunggal + gerbang ACC di `CLAUDE.md`) | |
 | 13 Nov (template `v08`/`v13`; animatic `tools/animatic.mjs`) | 25 Nov (`WORKFLOW.md` fase 5: mulai dari `remotion/src/e1/`) | Berlaku hanya untuk video lama #1–#26 |
 | 13 Nov (durasi fleksibel, naik bertahap) | 23 Nov (naskah 50–70 dtk) | |
-| 14 Nov (`cek-sutradara`, `cek-visual`) | 25 Nov (QC fase 7–8 `WORKFLOW.md`) | Alat tetap ada sebagai LEGACY (`tools/README.md`) |
-| 14 Nov (identitas = sistem kartu/kicker/palet) | 25 Nov (identitas = E1-03) | Kicker & kartu terang masih dipakai di E1 |
+| 14 Nov (`cek-sutradara`, `cek-visual`) | 25 Nov (QC fase 7–8 `WORKFLOW.md`) | Alat tetap ada sebagai LEGACY (`tools/README.md`); skill yang dirujuk kini di `arsip/skills/sutradara/SKILL.arsip.md` |
+| 14 Nov (identitas = sistem kartu/kicker/palet) | 25 Nov (identitas = E1-03) | Kicker & kartu terang masih dipakai di E1; `style/identitas.md` kini di `arsip/style-lama/identitas.md` |
 
 ## Tabel keputusan
 
