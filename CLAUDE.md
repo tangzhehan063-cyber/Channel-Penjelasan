@@ -8,6 +8,7 @@ Channel stickman self-improvement ada di repo terpisah `RAKA`; jangan campur gay
 Patokan = video **E1-03 "Tiang Listrik di Depan Pagar"** (`style/gaya-e1-03.md`, still `referensi/e1-03/`, kode `remotion/src/e1/Tiang03.tsx`).
 Dunia miniatur 3D distilisasi: geometri sederhana yang rapi, palet terang terkendali, kamera miring/isometrik-semu (atap, fasad, jalan, kedalaman terlihat), cahaya lembut, informasi menyatu di lingkungan, kamera & gerak untuk bercerita.
 **Jangan** dibuat fotorealistis, semi-realistis arsitektural, PBR berat, CGI realistis, estetika video AI, diagram datar tampak atas, atau motion graphics bergaya slide. Penyempurnaan hanya pada kamera, komposisi, cahaya, kedalaman, gerak, transisi, hierarki visual.
+**Rumus animasi 2** (keputusan 1 Des 2026): untuk seri "Bangun dari Nol" dipakai `remotion/src/e1/rumus2.tsx` (kotak membulat warna solid, bayangan kontak, gerak pegas + stagger, kamera spline), **satu rumah tunggal**, acuan kode `Bangun08.tsx`, `Septik09.tsx`, `Pagar10.tsx`. Ini penyempurnaan gerak di atas E1-03, bukan gaya baru: jangan mengubah `Tiang03.tsx`, `look.tsx`, atau referensi E1-03.
 
 ## Pipeline (detail: `WORKFLOW.md`)
 1 Riset & konsep → 2 Naskah dikunci → 3 VO final → 4 Perencanaan visual dari waktu VO → 5 Produksi visual dengan skill → 6 Integrasi → 7 Render final → 8 QC.
@@ -31,7 +32,7 @@ Isi `arsip/` adalah riwayat, **tidak berlaku** (termasuk aturan 3D diorama lama,
 - Awal sesi: `STATUS.md`, lalu bagian `WORKFLOW.md` untuk fase yang dikerjakan.
 - Fase 1–2: skill `script-writer` + `prompts/ScriptForge.md`. Caption: `caption/gaya-caption.md`.
 - Fase 3: `WORKFLOW.md` fase 3 (`tools/gemini_tts.py`, `tools/cek_suara.py`, `tools/align_teks.py`).
-- Fase 4–5: `style/gaya-e1-03.md`, skill `motion-skills` → `node tools/pilih-skill.mjs "<tugas>"` → baca hanya SKILL.md terpilih; skill proyek `remotion-fitur` (fitur Remotion) dan `breakdown` (adegan bongkar).
+- Fase 4–5: `style/gaya-e1-03.md` (+ `rumus2.tsx` untuk "Bangun dari Nol"), skill `motion-skills` → `node tools/pilih-skill.mjs "<tugas>"` → baca hanya SKILL.md terpilih; skill proyek `remotion-fitur` (fitur Remotion) dan `breakdown` (adegan bongkar).
 - Fase 6–8: `WORKFLOW.md` fase 6–8, `style/cek-bug.md`.
 - Log video: `e1/eNN-<slug>.md` (template `e1/_template-log.md`); desain eksperimen `e1/EKSPERIMEN.md`.
 - Container baru: `./setup.sh`. Tiap kemajuan: perbarui `STATUS.md`, commit, push ke cabang kerja.

@@ -5,6 +5,8 @@ Riwayat lengkap sampai 25 Nov 2026: `arsip/riwayat/STATUS-riwayat-sampai-2026-11
 - **Satu pipeline aktif:** `WORKFLOW.md` (8 fase). Instruksi utama `CLAUDE.md` diringkas; aturan lama diarsipkan di `arsip/`.
 - **Patokan visual:** E1-03 (`style/gaya-e1-03.md`, still `referensi/e1-03/`, kode `remotion/src/e1/Tiang03.tsx`, cadangan branch `backup/e1-03-tiang-listrik`).
 - **Pustaka skill:** 56 skill iart-ai di `pustaka-skill/motion/`; registry `pustaka-skill/REGISTRY.md`; router `node tools/pilih-skill.mjs`; aturan `pustaka-skill/INTEGRASI.md`.
+- **Rumus animasi 2 (1 Des):** `remotion/src/e1/rumus2.tsx` untuk seri "Bangun dari Nol" (#08–#10, satu rumah tunggal); potongan struktur dari `kit3d.tsx` (adaptasi `pustaka-skill/remotion-3d-skill/`).
+- **Cleanup repo (3 Des):** cabang `claude/repository-cleanup`, rencana `CLEANUP_PLAN.md`, kandidat arsip `ARSIP-KANDIDAT.md`; hanya dokumentasi, tanpa pemindahan/penghapusan.
 - **Alat baru:** `tools/render-bagian.sh` (render per bagian + loudnorm), `tools/pratinjau.sh` (still + contact sheet), `tools/cek-frame-rusak.py`, `tools/skill-registry.mjs`, `tools/pilih-skill.mjs`.
 
 ## Video E1

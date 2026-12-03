@@ -1,6 +1,29 @@
 # Keputusan user yang berlaku (satu sumber kebenaran)
 Tambahkan baris baru di bawah, jangan mengedit yang lama (beri tanggal). Bila dokumen lain bertentangan, file ini menang.
 
+## Ringkasan keputusan aktif (per 3 Des 2026)
+Ringkasan ini tidak menggantikan tabel; bila ada beda, baris tabel terbaru menang.
+- **Pipeline:** satu urutan 8 fase di `WORKFLOW.md` (25 Nov). Gerbang ACC: topik, naskah, VO, style/contact sheet, render penuh, aset lokal eksternal baru, publish, merge ke `main`.
+- **Git:** kerja di cabang `claude/*`; Claude tidak merge ke `main`, PR hanya bila user minta (25 Nov).
+- **Visual:** identitas dasar E1-03 (25 Nov); rumus animasi 2 (`remotion/src/e1/rumus2.tsx`) disetujui untuk seri "Bangun dari Nol" (1 Des); seri itu memakai **satu rumah tunggal** (1 Des). Semua visual dari kode, tanpa API AI (23 Nov).
+- **Konten:** audiens 25 sampai akhir 30-an (28 Nov); naskah 50–70 dtk, ±110–155 kata, dengan kasus nyata bersumber (23 Nov); topik dicari sendiri (23 Nov). Format "Kalau..." masih eksperimen (30 Nov).
+- **VO:** selalu tanya Gemini TTS atau ElevenLabs (13 Nov); ElevenLabs 1 take (11 Nov).
+- **Hasil:** MP4 dikirim ke user lewat chat tanpa versi 540p (1 Des); hasil jadi di Google Drive, bukan GitHub (11 Nov).
+- **Pustaka:** 56 skill motion lewat registry/router (25 Nov); `remotion-3d-skill` dipakai selektif lewat `kit3d.tsx` (30 Nov).
+
+## Baris yang digantikan (superseded)
+Baris di tabel tidak diedit; daftar ini menandai yang tidak berlaku lagi.
+| Baris | Digantikan oleh | Catatan |
+|---|---|---|
+| 9 Nov, 16 Nov (Claude merge sendiri) | 25 Nov (Claude tidak merge) | |
+| 12 Nov (ACC hanya 2 titik) | 25 Nov (urutan produksi tunggal + gerbang ACC di `CLAUDE.md`) | |
+| 13 Nov (template `v08`/`v13`; animatic `tools/animatic.mjs`) | 25 Nov (`WORKFLOW.md` fase 5: mulai dari `remotion/src/e1/`) | Berlaku hanya untuk video lama #1–#26 |
+| 13 Nov (durasi fleksibel, naik bertahap) | 23 Nov (naskah 50–70 dtk) | |
+| 14 Nov (`cek-sutradara`, `cek-visual`) | 25 Nov (QC fase 7–8 `WORKFLOW.md`) | Alat tetap ada sebagai LEGACY (`tools/README.md`) |
+| 14 Nov (identitas = sistem kartu/kicker/palet) | 25 Nov (identitas = E1-03) | Kicker & kartu terang masih dipakai di E1 |
+
+## Tabel keputusan
+
 | Tanggal | Keputusan | Sumber |
 |---|---|---|
 | 9 Nov | Setelah video selesai, PR ke `main` dan Claude merge sendiri | `WORKFLOW.md` langkah 7 |
