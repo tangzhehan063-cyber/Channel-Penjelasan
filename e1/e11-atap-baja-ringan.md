@@ -4,8 +4,11 @@
 - [x] Topik: 3 Des 2026 (A, pakai rumus 3)
 - [x] Naskah: 3 Des 2026 (137 kata, `naskah/e11-atap-baja-ringan.txt`)
 - [x] VO final: 3 Des 2026 (Gemini Achernar, gemini-3.1-flash-tts-preview; atempo 1,15 → 62,1 dtk, F0 163 Hz, lolos `cek_suara`)
-- [ ] Sheet (`referensi/e1-11/sheet-semua-adegan.jpg`)
-- [ ] Render penuh
+- [x] Sheet: 3 Des 2026
+- [x] Render penuh: 3 Des 2026
+
+## Render & QC
+- `tools/render-bagian.sh`: 1875 frame, 0 frame rusak; 62,5 dtk. Loudness awal −15,5 LUFS (di luar ±1) → audio saja dinormalisasi ulang (`loudnorm I=-14 TP=-1.2`, video disalin): −14,5 LUFS, puncak −1,1 dB. `cek-mandiri` OK. MP4 dikirim (tanpa 540p).
 
 ## Riset
 `riset/2026-12-03-atap-baja-ringan.md`
