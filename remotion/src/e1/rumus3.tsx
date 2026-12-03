@@ -75,7 +75,7 @@ export const PilGaris: React.FC<{t: number; a: number; b: number; at: V3; cam: K
       <line x1={x} y1={y} x2={x2} y2={y2} stroke={c} strokeWidth={5} strokeLinecap="round" />
       <circle cx={x} cy={y} r={11} fill="#fff" stroke={c} strokeWidth={5} />
     </svg>
-    {k > 0.01 && <div style={{position: 'absolute', left: Math.max(40, Math.min(1040, x + dx)), top: y + dy, transform: `translate(${dx >= 0 ? '0' : '-100%'},-50%) scale(${k})`, transformOrigin: dx >= 0 ? '0 50%' : '100% 50%', padding: '12px 26px 14px', borderRadius: 999, background: c, color: '#fff', fontFamily: 'Inter', fontWeight: 900, fontSize: 42, whiteSpace: 'nowrap', boxShadow: '0 10px 26px rgba(30,30,30,0.25)'}}>{text}</div>}
+    {k > 0.01 && <div style={{position: 'absolute', left: dx >= 0 ? Math.min(600, x + dx) : Math.max(420, x + dx), top: y + dy, transform: `translate(${dx >= 0 ? '0' : '-100%'},-50%) scale(${k})`, transformOrigin: dx >= 0 ? '0 50%' : '100% 50%', padding: '12px 26px 14px', borderRadius: 999, background: c, color: '#fff', fontFamily: 'Inter', fontWeight: 900, fontSize: 42, whiteSpace: 'nowrap', boxShadow: '0 10px 26px rgba(30,30,30,0.25)'}}>{text}</div>}
   </div>);
 };
 
