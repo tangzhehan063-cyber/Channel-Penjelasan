@@ -58,3 +58,5 @@ Baris di tabel tidak diedit; daftar ini menandai yang tidak berlaku lagi.
 | 1 Des | Video berikutnya: kirim MP4 final saja, **tanpa versi 540p** | chat (user) |
 | 2 Des | Topik dak beton dibatalkan; E1 #10 = pagar tembok | chat (user) |
 | 3 Des | E1 #10 (pagar tembok) tidak dirender (user) | chat (user) |
+| 3 Des | Rumus 3 (`remotion/src/e1/rumus3.tsx`: jatuh-gravitasi, debu, bayangan reaktif, kamera kontinu, guncang, label bergaris) dipakai mulai video berikutnya, di atas rumus 2 | chat (user) |
+| 3 Des | Topik E1 #11: atap baja ringan (Bangun dari Nol #4), twist rangka tidak diangkur ke ring balok | chat (user) |
