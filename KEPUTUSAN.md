@@ -34,3 +34,4 @@ Tambahkan baris baru di bawah, jangan mengedit yang lama (beri tanggal). Bila do
 | 1 Des | E1 #07 tidak dirender (user); lanjut #08 | chat (user) |
 | 1 Des | Video berikutnya: kirim MP4 final saja, **tanpa versi 540p** | chat (user) |
 | 2 Des | Topik dak beton dibatalkan; E1 #10 = pagar tembok | chat (user) |
+| 3 Des | E1 #10 (pagar tembok) tidak dirender (user) | chat (user) |
